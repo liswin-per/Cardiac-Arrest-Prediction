@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="overlay">
+
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/aboutUs">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <h1 class="main-title">Prediction Result</h1>
+
+        <div class="container result-box">
+            <p><strong>Name:</strong> {{ name }}</p>
+            <p><strong>Email:</strong> {{ email }}</p>
+
+            <h2 class="result-text">{{ result }}</h2>
+
+            <a href="/" class="back-btn">Go Back</a>
+        </div>
+
+    </div>
+</body>
+</html>

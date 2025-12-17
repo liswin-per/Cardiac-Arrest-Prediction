@@ -1,0 +1,135 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY BACKGROUND */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url("pic.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    min-height: 100vh;
+    background: rgba(0, 0, 0, 0.65);
+    padding-bottom: 50px;
+}
+
+/* NAVBAR */
+header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 15px 0;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* TITLES */
+.main-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #d1d5db;
+}
+
+/* FORM CARD */
+.container {
+    max-width: 450px;
+    margin: auto;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.75);
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+}
+
+/* FORM */
+.container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.container label {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #e5e7eb;
+}
+
+.container input {
+    margin-top: 6px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background: #111827;
+    color: white;
+}
+
+.container input:focus {
+    outline: 2px solid #3b82f6;
+}
+
+/* BUTTON */
+.container button {
+    margin-top: 20px;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background: #1d4ed8;
+}
+
+/* RESULT PAGE */
+.result-box {
+    text-align: center;
+}
+
+.result-text {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.back-btn:hover {
+    background: #1d4ed8;
+}

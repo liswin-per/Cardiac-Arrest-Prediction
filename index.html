@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cardiac Arrest Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="overlay">
+
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/aboutUs">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <h1 class="main-title">Cardiac Arrest Prediction</h1>
+        <p class="subtitle">AI-powered early cardiac risk assessment</p>
+
+        <div class="container">
+            <form action="/predict" method="POST">
+
+                <label>Full Name</label>
+                <input type="text" name="name" required>
+
+                <label>Email</label>
+                <input type="email" name="email" required>
+
+                <label>Age</label>
+                <input type="number" name="age" required>
+
+                <label>Blood Pressure (mmHg)</label>
+                <input type="number" name="bloodPressure" required>
+
+                <label>Cholesterol Level</label>
+                <input type="number" name="cholesterol" required>
+
+                <label>Exercise (0 = No, 1 = Yes)</label>
+                <input type="number" name="exercise" required>
+
+                <label>Pain (0 = No, 1 = Yes)</label>
+                <input type="number" name="pain" required>
+
+                <label>Heart Rate (bpm)</label>
+                <input type="number" name="heartRate" required>
+
+                <button type="submit">Predict</button>
+
+            </form>
+        </div>
+
+    </div>
+</body>
+</html>
